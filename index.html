@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Focalan'ın tarayıcıda çalışan eğitim ve belge uygulamaları." />
+    <title>Focalan | Uygulamalar</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-shell">
+      <nav class="nav" aria-label="Ana gezinme">
+        <a class="brand" href="#" aria-label="Ana sayfa">
+          <span class="brand-mark">F</span>
+          <span>Focalan</span>
+        </a>
+        <a class="github-link" href="https://github.com/focalan" target="_blank" rel="noreferrer">
+          GitHub
+          <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Kişisel uygulama vitrini</p>
+        <h1>Dosyalarla çalışan<br /><span>pratik araçlar.</span></h1>
+        <p class="hero-copy">
+          Eğitim ve belge işlerini hızlandıran, verilerinizi tarayıcınızda işleyen küçük ama kullanışlı uygulamalar.
+        </p>
+      </section>
+
+      <section class="projects" aria-label="Uygulamalar">
+        <article class="project-card certificate-card reveal">
+          <div class="card-top">
+            <span class="project-number">01</span>
+            <span class="status"><i></i> Tarayıcı uygulaması</span>
+          </div>
+          <div class="card-content">
+            <p class="category">Belge üretimi</p>
+            <h2>Toplu Sertifika<br />Hazırlama</h2>
+            <p class="description">
+              Excel listesindeki öğrenciler için PDF sertifikaları üretir. Şablon üzerinde alanları
+              belirleyebilir, yazı tipini ve seri numaralarını düzenleyebilirsiniz.
+            </p>
+            <ul class="features" aria-label="Özellikler">
+              <li>Excel ve CSV desteği</li>
+              <li>Canlı PDF önizleme</li>
+              <li>Toplu ZIP indirme</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="primary-action" href="https://focalan.github.io/sertifika-web/" target="_blank" rel="noreferrer">
+              Uygulamayı aç <span aria-hidden="true">→</span>
+            </a>
+            <a class="secondary-action" href="https://github.com/focalan/sertifika-web" target="_blank" rel="noreferrer">
+              Kaynak kodu
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card report-card reveal">
+          <div class="card-top">
+            <span class="project-number">02</span>
+            <span class="status"><i></i> Tarayıcı uygulaması</span>
+          </div>
+          <div class="card-content">
+            <p class="category">PDF işleme</p>
+            <h2>Ara Karne<br />Ayırıcı</h2>
+            <p class="description">
+              Toplu ara karne PDF'indeki sayfaları öğrenci adına göre ayırır ve düzenli sınıf
+              klasörleri içinde ZIP olarak hazırlar.
+            </p>
+            <ul class="features" aria-label="Özellikler">
+              <li>Yerel PDF okuma</li>
+              <li>Öğrenci bazlı ayırma</li>
+              <li>Güvenli toplu indirme</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="primary-action" href="https://focalan.github.io/ara-karne-pages/" target="_blank" rel="noreferrer">
+              Uygulamayı aç <span aria-hidden="true">→</span>
+            </a>
+            <a class="secondary-action" href="https://github.com/focalan/ara-karne-pages" target="_blank" rel="noreferrer">
+              Kaynak kodu
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section class="privacy">
+        <div class="privacy-icon" aria-hidden="true">◆</div>
+        <p><strong>Gizlilik ön planda.</strong> Uygulamalar dosyaları sunucuya yüklemeden, doğrudan tarayıcınızda işler.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Focalan</p>
+      <a href="https://github.com/focalan" target="_blank" rel="noreferrer">github.com/focalan</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
