@@ -24,8 +24,7 @@ function createProjectCard(repo, index) {
   const title = document.createElement("h2");
   title.textContent = repo.name === "ara-karne-pages"
   ? "Ara Karne Ayırıcı"
-  : repo.name.replace(/[-_]+/g, " ");
-  const description = document.createElement("p");
+    const description = document.createElement("p");
   description.className = "description";
   description.textContent = repo.description || "GitHub'da yayınlanan bir proje.";
   content.append(category, title, description);
