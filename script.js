@@ -22,7 +22,6 @@ function createProjectCard(repo, index) {
   category.className = "category";
   category.textContent = repo.language || "Uygulama";
   const title = document.createElement("h2");
-  
   title.textContent = repo.name === "ara-karne-pages"
   ? "Ara Karne Ayırıcı"
   title.textContent = repo.name === "sinav analiz paneli"
