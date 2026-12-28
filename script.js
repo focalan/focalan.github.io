@@ -29,6 +29,7 @@ function createProjectCard(repo, index) {
   ? "Sınav Analiz Paneli"
   title.textContent = repo.name === "sertifika web"
   ? "Sertifika-Belge Alan Yazdırma"
+  : repo.name.replace(/[-_]+/g, " ");
   const description = document.createElement("p");
   description.className = "description";
   description.textContent = repo.description || "GitHub'da yayınlanan bir proje.";
