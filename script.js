@@ -23,16 +23,12 @@ function createProjectCard(repo, index) {
   category.textContent = repo.language || "Uygulama";
   
   const title = document.createElement("h2");
-  title.textContent = repo.name === "ara-karne-pages"
-   ? "Ara Karne Ayırıcı"
-
-  title.textContent = repo.name === "sinav analiz paneli"
-  ? "Sınav Analiz Paneli"
-
-  title.textContent = repo.name === "sertifika web"
-  ? "Sertifika-Belge Alan Yazdırma"
-    
-  : repo.name.replace(/[-_]+/g, " ");
+  const customTitles = {
+    "ara-karne-pages": "Ara Karne Ayırıcı",
+    "sinav-analiz-paneli": "Sınav Analiz Paneli",
+    "sertifika-web": "Sertifika-Belge Alan Yazdırma",
+  };
+  title.textContent = customTitles[repo.name] || repo.name.replace(/[-_]+/g, " ");
   
   const description = document.createElement("p");
   description.className = "description";
