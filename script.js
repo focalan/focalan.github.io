@@ -21,7 +21,18 @@ function createProjectCard(repo, index) {
   const category = document.createElement("p");
   category.className = "category";
   category.textContent = repo.language || "Uygulama";
+  
   const title = document.createElement("h2");
+  title.textContent = repo.name === "ara-karne-pages"
+   ? "Ara Karne Ayırıcı"
+
+  title.textContent = repo.name === "sinav analiz paneli"
+  ? "Sınav Analiz Paneli"
+
+  title.textContent = repo.name === "sertifika web"
+  ? "Sertifika-Belge Alan Yazdırma"
+    
+  : repo.name.replace(/[-_]+/g, " ");
   
   const description = document.createElement("p");
   description.className = "description";
