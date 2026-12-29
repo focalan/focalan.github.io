@@ -22,7 +22,7 @@ function createProjectCard(repo, index) {
   category.className = "category";
   category.textContent = repo.language || "Uygulama";
   const title = document.createElement("h2");
-  : repo.name.replace(/[-_]+/g, " ");
+  
   const description = document.createElement("p");
   description.className = "description";
   description.textContent = repo.description || "GitHub'da yayınlanan bir proje.";
